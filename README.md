@@ -65,4 +65,4 @@ See `CITATION.cff`. Please also cite the datasets (IoT-DIAD, ToN-IoT, N-BaIoT) a
 
 ## Use of AI tools
 
-An AI assistant (Claude, Anthropic) helped draft parts of the analysis code. All code was reviewed and executed by the authors, and every reported number was produced by the code in this repository.
+An AI assistant helped draft parts of the analysis code. All code was reviewed and executed by the authors, and every reported number was produced by the code in this repository.
