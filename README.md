@@ -98,7 +98,7 @@ The code is released under MIT (see `LICENSE`). The aggregated results in `05_re
 ```bibtex
 @misc{nghiem2026dirichlet,
   title  = {Dirichlet Is Not a Device: Synthetic Client Partitions Misstate the Cost of Federated Intrusion Detection in IoT},
-  author = {Nguyen Duy Nghiem and Hoang Nhu Vinh and Tran Trong Minh},
+  author = {Nguyen, Duy Nghiem and Hoang, Nhu Vinh and Tran, Trong Minh},
   year   = {2026},
   note   = {Manuscript, version 1.8}
 }
