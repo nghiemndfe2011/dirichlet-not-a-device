@@ -1,0 +1,13 @@
+view,cut,target,alpha,job,stat,natural_value,dir_value,natural_size_cv,dir_size_cv
+iotdiad_flow_B,0.6,oc,0.281,dir0.281,oc_share,0.15,0.125,0.863,1.464
+iotdiad_flow_B,0.6,sd,0.447,dir0.447,posrate_sd,0.3587,0.3591,0.863,1.129
+iotdiad_flow_B,0.7,oc,0.206,dir0.206,oc_share,0.2128,0.1817,0.865,1.577
+iotdiad_flow_B,0.7,sd,0.24,dir0.24,posrate_sd,0.3846,0.3811,0.865,1.512
+iotdiad_flow_B,0.8,oc,0.206,dir0.206,oc_share,0.2031,0.2227,0.819,1.366
+iotdiad_flow_B,0.8,sd,0.328,dir0.328,posrate_sd,0.3827,0.3787,0.819,1.172
+ton_iot,0.6,oc,0.206,dir0.206,oc_share,0.2022,0.1945,1.634,1.522
+ton_iot,0.6,sd,0.713,dir0.713,posrate_sd,0.1654,0.1878,1.634,0.957
+ton_iot,0.7,oc,0.281,dir0.281,oc_share,0.2143,0.1857,1.484,1.571
+ton_iot,0.7,sd,0.713,dir0.713,posrate_sd,0.1707,0.1754,1.484,0.99
+ton_iot,0.8,oc,0.281,dir0.281,oc_share,0.2143,0.189,1.355,1.854
+ton_iot,0.8,sd,1.14,dir1.14,posrate_sd,0.1654,0.1365,1.355,0.838

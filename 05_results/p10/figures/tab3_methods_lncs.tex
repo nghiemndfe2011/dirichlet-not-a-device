@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Methods at the 70\% cut (paired 95\% CIs over five seeds). $\Delta$: device-client AUC gain over device-client FedAvg (first row: FedAvg AUC). Gap: Dirichlet ($\alpha{=}0.5$) minus device AUC when both use the method; ``--'' = only defined for device clients.}
+\label{tab:methods}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllll}
+\toprule
+ & \multicolumn{2}{c}{IoT-DIAD (flow)} & \multicolumn{2}{c}{ToN-IoT} \\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & $\Delta$ vs FedAvg & Gap Dir.\ $-$ device & $\Delta$ vs FedAvg & Gap Dir.\ $-$ device \\
+\midrule
+FedAvg & AUC 0.863 & +.127 [.115, .138] & AUC 0.501 & +.283 [.226, .339] \\
+\addlinespace
+FedProx $\mu$=0.01 & +.004 [-.006, .014] & +.124 [.106, .141] & +.069 [.007, .130] & +.210 [.133, .288] \\
+FedProx $\mu$=0.1 & +.023 [.016, .031] & +.099 [.088, .111] & +.138 [.069, .207] & +.113 [.063, .164] \\
+FedProx $\mu$=1 & -.029 [-.061, .003] & +.104 [.063, .145] & +.033 [-.012, .078] & +.075 [.027, .123] \\
+MLP-L (256-128-64) & +.047 [.023, .071] & +.085 [.066, .105] & -.012 [-.068, .043] & +.303 [.163, .442] \\
+MLP-BN (FedAvg) & +.092 [.076, .108] & +.037 [.027, .047] & +.241 [.198, .284] & +.123 [-.042, .287] \\
+\addlinespace
+Local FT & -.236 [-.246, -.227] & -- & +.314 [.235, .392] & -- \\
+Local FT, skip 1-class & -.088 [-.105, -.071] & -- & +.313 [.234, .392] & -- \\
+FedBN & -.278 [-.414, -.142] & -- & +.388 [.310, .467] & -- \\
+FedBN, skip 1-class & -.155 [-.312, .002] & -- & +.400 [.331, .470] & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

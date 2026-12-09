@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Forward-chaining test windows (row quantiles, hence unequal lengths; the 70\% and 80\% windows overlap). Last two columns: share of test rows from devices unseen in training, and from devices that were single-class in training.}
+\label{tab:windows}
+\scriptsize
+\begin{tabular}{llcrrrr}
+\toprule
+Dataset & Cut & Test window (MM-DD) & Length & Attack share & Unseen dev. & One-class dev. \\
+\midrule
+IoT-DIAD (flow) & 60\% & 10-08 → 10-25 & 18 d & 0.67 & 0.0\% & 40.5\% \\
+ & 70\% & 10-25 → 10-26 & 27 h & 0.95 & 0.0\% & 26.9\% \\
+ & 80\% & 10-25 → 11-07 & 13 d & 0.92 & 0.0\% & 28.4\% \\
+ToN-IoT & 60\% & 04-26 → 04-27 & 24 h & 0.97 & 1.6\% & 2.5\% \\
+ & 70\% & 04-26 → 04-27 & 12 h & 0.99 & 9.2\% & 9.0\% \\
+ & 80\% & 04-27 → 04-29 & 56 h & 0.93 & 0.2\% & 27.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}

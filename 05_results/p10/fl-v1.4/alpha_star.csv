@@ -1,0 +1,33 @@
+view,cut,metric,alpha_star,sign_if_none,n_seeds_with_crossing,n_seeds,seed_alpha_star_min,seed_alpha_star_max
+iotdiad_flow_B,pooled,auc,none,dir > natural at all α,1,5,0.057,0.057
+iotdiad_flow_B,0.6,auc,none,dir > natural at all α,0,5,,
+iotdiad_flow_B,0.7,auc,none,dir > natural at all α,1,5,0.093,0.093
+iotdiad_flow_B,0.8,auc,0.185,,5,5,0.053,0.196
+iotdiad_flow_B,pooled,fpr_at_tpr95,none,dir < natural at all α,3,5,0.068,0.115
+iotdiad_flow_B,0.6,fpr_at_tpr95,none,dir < natural at all α,2,5,0.065,0.096
+iotdiad_flow_B,0.7,fpr_at_tpr95,none,dir < natural at all α,1,5,0.085,0.085
+iotdiad_flow_B,0.8,fpr_at_tpr95,0.186,,5,5,0.142,0.191
+iotdiad_flow_B,pooled,fpr_client_p90,0.876,,5,5,0.475,3.08
+iotdiad_flow_B,0.6,fpr_client_p90,0.255,,5,5,0.077,0.967
+iotdiad_flow_B,0.7,fpr_client_p90,none,dir > natural at all α,1,5,1.828,1.828
+iotdiad_flow_B,0.8,fpr_client_p90,1.14,,5,5,0.057,1.414
+iotdiad_flow_B,pooled,bal_acc_tuned,none,dir > natural at all α,0,5,,
+iotdiad_flow_B,0.6,bal_acc_tuned,none,dir > natural at all α,1,5,0.098,0.098
+iotdiad_flow_B,0.7,bal_acc_tuned,none,dir > natural at all α,1,5,0.078,0.078
+iotdiad_flow_B,0.8,bal_acc_tuned,none,dir > natural at all α,2,5,0.147,0.294
+ton_iot,pooled,auc,none,dir > natural at all α,3,5,0.062,0.083
+ton_iot,0.6,auc,0.0805,,3,5,0.057,0.087
+ton_iot,0.7,auc,none,dir > natural at all α,0,5,,
+ton_iot,0.8,auc,0.126,,4,5,0.076,0.241
+ton_iot,pooled,fpr_at_tpr95,none,dir < natural at all α,2,5,0.061,0.077
+ton_iot,0.6,fpr_at_tpr95,0.305,,5,5,0.072,0.698
+ton_iot,0.7,fpr_at_tpr95,none,dir < natural at all α,2,5,0.053,0.054
+ton_iot,0.8,fpr_at_tpr95,none,dir < natural at all α,2,5,0.052,0.097
+ton_iot,pooled,fpr_client_p90,0.989; 3.98,,3,5,0.056,0.777
+ton_iot,0.6,fpr_client_p90,none,dir > natural at all α,3,5,0.289,0.885
+ton_iot,0.7,fpr_client_p90,0.999; 1.06,,1,5,0.077,0.077
+ton_iot,0.8,fpr_client_p90,0.693,,4,5,0.13,1.476
+ton_iot,pooled,bal_acc_tuned,0.15,,4,5,0.092,0.604
+ton_iot,0.6,bal_acc_tuned,none,dir < natural at all α,5,5,0.05,4.553
+ton_iot,0.7,bal_acc_tuned,0.0517,,5,5,0.05,0.166
+ton_iot,0.8,bal_acc_tuned,0.157,,4,5,0.101,0.43
