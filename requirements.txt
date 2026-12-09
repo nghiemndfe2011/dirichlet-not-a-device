@@ -1,9 +1,0 @@
-# Versions used on Google Colab (Nov 2026) should be pinned from <base>/07_env/requirements-colab-*.txt if available.
-numpy>=1.26
-pandas>=2.1
-polars>=1.0
-pyarrow>=14
-scikit-learn>=1.4
-scipy>=1.11
-torch>=2.2
-matplotlib>=3.8
