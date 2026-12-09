@@ -1,0 +1,11 @@
+02_data/
+05_results/p03/
+*.parquet
+*.npy
+*.pcap
+*.zip
+run_log.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
