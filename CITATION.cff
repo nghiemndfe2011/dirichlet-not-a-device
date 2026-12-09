@@ -1,27 +1,20 @@
-cff-version: 1.8
-message: "If you use this code, please cite the paper below."
-title: "Dirichlet Is Not a Device: code and results"
+cff-version: 1.2.0
+message: "If you use this code or the aggregated results, please cite the paper."
+title: "Dirichlet Is Not a Device: Synthetic Client Partitions Misstate the Cost of Federated Intrusion Detection in IoT"
+version: "1.8"
+type: software
+license: MIT
+repository-code: "https://github.com/nghiemndfe2011/dirichlet-not-a-device"
 authors:
   - family-names: Nguyen
     given-names: Duy Nghiem
-    orcid: "https://orcid.org/0000-0001-8522-0202"
     affiliation: "Greenwich Vietnam, FPT University"
+    orcid: "https://orcid.org/0000-0001-8522-0202"
   - family-names: Hoang
     given-names: Nhu Vinh
     affiliation: "Greenwich Vietnam, FPT University"
+    orcid: "https://orcid.org/0009-0006-7117-1538"
   - family-names: Tran
     given-names: Trong Minh
     affiliation: "Greenwich Vietnam, FPT University"
-license: MIT
-preferred-citation:
-  type: article
-  title: "Dirichlet Is Not a Device: Synthetic Client Partitions Misstate the Cost of Federated Intrusion Detection in IoT"
-  authors:
-    - family-names: Nguyen
-      given-names: Duy Nghiem
-    - family-names: Hoang
-      given-names: Nhu Vinh
-    - family-names: Tran
-      given-names: Trong Minh
-  year: 2026
-  notes: "Manuscript"
+    orcid: "https://orcid.org/0009-0009-9631-9369"
